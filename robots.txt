@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://anasalkarmi.co.uk/sitemap.xml
