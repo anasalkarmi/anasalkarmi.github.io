@@ -1,0 +1,22 @@
+.film-player{display:block;position:relative;border-radius:8px;overflow:hidden;isolation:isolate;outline-offset:5px}
+.film-player img{transition:transform .55s ease}
+.film-player:hover img{transform:scale(1.025)}
+.film-player::after{content:"";position:absolute;inset:55% 0 0;background:linear-gradient(transparent,rgba(0,0,0,.87));pointer-events:none}
+.film-watch{position:absolute;inset-inline:4%;bottom:6%;display:flex;align-items:center;gap:12px;color:#fff;z-index:1;font-weight:600;font-size:clamp(14px,1.4vw,19px);line-height:1.3}
+.film-watch svg{flex:none;width:clamp(32px,3.5vw,48px);height:auto;color:var(--pf-gold)}
+.film-watch time{margin-inline-start:auto;font:normal 15px var(--pf-mono);letter-spacing:.05em}
+.pf-container .film-links{margin-block-start:clamp(34px,4vw,52px)}
+.film-links h2{font:800 clamp(29px,3.5vw,46px)/1.1 var(--pf-title);text-transform:uppercase;color:var(--pf-fg);margin-bottom:20px}
+.film-links h2:lang(ar){font:700 clamp(25px,3vw,36px)/1.4 'IBM Plex Sans Arabic',sans-serif}
+.film-links .episode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 5%}
+.episode-grid a{display:flex;align-items:center;gap:18px;min-width:0;padding-block:15px;border-top:1px solid var(--pf-line);font-size:clamp(16px,1.45vw,21px);line-height:1.35;text-decoration:none}
+.episode-grid a:hover,.episode-grid a:focus-visible{color:var(--pf-gold)}
+.episode-grid time{margin-inline-start:auto;color:var(--pf-muted);font:normal 15px var(--pf-mono);white-space:nowrap}
+.episode-grid .num{font:normal 15px var(--pf-mono);color:var(--pf-gold)}
+.episode-grid a::after{content:'↗';font:18px/1 system-ui;color:var(--pf-gold)}
+.episode-grid a:lang(ar)::after{content:'↖'}
+.pf-detail .film-story p{margin:0}
+.pf-detail .film-story .pf-textlink{color:var(--pf-gold)}
+.pf-media figcaption .pf-textlink{font-size:inherit}
+@media(max-width:700px){.film-links .episode-grid{grid-template-columns:1fr}.episode-grid a{gap:11px;padding-block:13px}.film-watch{gap:8px}.film-watch time{font-size:13px}.pf-detail .pf-media figcaption{margin-top:5px;min-height:28px}}
+@media(prefers-reduced-motion:reduce){.film-player:hover img{transform:none}.film-player img{transition:none}}
