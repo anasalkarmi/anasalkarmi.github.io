@@ -60,6 +60,16 @@
 }
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"أنس الكرمي | من أعمالي في التصوير","description":"من تصوير أنس الكرمي في فيلم «البحيرة الوردية» وتحقيق «الملاحَقون» للجزيرة، ولقطات من حوارات في الاستوديو وحفل في لندن.","creator":{"@type":"Person","name":"أنس الكرمي","url":"https://anasalkarmi.co.uk/"},"url":"https://anasalkarmi.co.uk/ar.html#showreel","duration":"PT1M4S","encodingFormat":"video/mp4","contentUrl":"https://anasalkarmi.co.uk/reel-2026.mp4?v=8","thumbnailUrl":"https://anasalkarmi.co.uk/reel-cover.jpg?v=8","uploadDate":"2026-12-25"}</script>
+<style>
+.film-wrap{position:relative}
+.film-wrap #film{display:block}
+#film-start[hidden]{display:none}
+#film-start{position:absolute;inset:0;border:none;padding:0;cursor:pointer;background:#080806 url("/reel-cover.jpg?v=8") center/contain no-repeat;border-radius:8px}
+#film-start span{box-sizing:border-box;position:absolute;left:36.5%;top:44%;width:clamp(46px,12.5vw,108px);aspect-ratio:1;display:grid;place-items:center;transform:translate(-50%,-50%);background:#ff9f43;border-radius:50%;color:#100d0c;box-shadow:0 0 0 6px rgba(255,159,67,.16),0 10px 42px rgba(0,0,0,.4)}
+#film-start svg{height:42%;width:42%;margin-left:6%}
+#film-start:focus-visible span{outline:3px solid white;outline-offset:4px}
+#film-start:hover span{background:#ffb671}
+</style>
 </head>
 <body id="top">
 <a class="skip" href="#main">انتقل إلى المحتوى</a>
@@ -174,9 +184,12 @@
     <h2 id="reel-title">لقطات من أعمالي</h2>
     <span class="tc" dir="ltr">01:04 &nbsp; / &nbsp; 2026</span>
   </div>
+  <div class="film-wrap">
   <video id="film" controls playsinline preload="none" poster="/reel-cover.jpg?v=8" width="1920" height="1080" src="/reel-2026.mp4?v=8" aria-labelledby="reel-title" aria-describedby="reel-desc" tabindex="0">
     <a href="/reel-2026.mp4?v=8">شاهد الفيديو</a>
   </video>
+  <button id="film-start" type="button" hidden aria-label="شاهد فيديو الأعمال" aria-controls="film"><span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></span></button>
+  </div>
   <div class="row caption"><p id="reel-desc">صوّرتُ عمّال الملح في السنغال لفيلم «البحيرة الوردية»، ومشاهد تامر المسحال ومقابلاته في تحقيق «الملاحَقون». هنا لقطات من العملين ومن تصويري في الاستوديو وعلى المسرح.</p><a class="link" href="/reel-2026.mp4?v=8" target="_blank" rel="noopener">افتح الفيديو في نافذة جديدة <span aria-hidden="true">↖</span></a></div>
   <details class="guide">
     <summary>دليل اللقطات</summary>
@@ -417,6 +430,22 @@
   refreshMontage();
   reduced.addEventListener?.('change', () => { if (reduced.matches) { wantsMotion = false; syncMotion(); } });
   document.addEventListener('visibilitychange', syncMotion);
+  const filmStart = get('film-start');
+  function showPlayer(){
+    filmStart.hidden = true;
+    film.tabIndex = 0;
+    film.controls = true;
+  }
+  function startPlayer(){
+    showPlayer();
+    film.play().catch(() => {});
+    film.focus({preventScroll:true});
+  }
+  filmStart.addEventListener('click',startPlayer);
+  film.addEventListener('play',showPlayer);
+  film.tabIndex = -1;
+  film.controls = false;
+  filmStart.hidden = false;
   film.addEventListener('play', syncMotion);
   film.addEventListener('pause', syncMotion);
   if ('IntersectionObserver' in window) {
@@ -428,8 +457,7 @@
       e.preventDefault();
       if (location.hash !== '#showreel') history.pushState(null, '', '#showreel');
       if (link.classList.contains('cue')) film.currentTime = Number(link.hash.slice(3));
-      film.play().catch(() => {});
-      film.focus({preventScroll:true});
+      startPlayer();
       film.scrollIntoView({block:'center',behavior:'instant'});
     });
   });
