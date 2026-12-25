@@ -17,11 +17,12 @@
 <meta property="og:url" content="https://anasalkarmi.co.uk/">
 <meta property="og:title" content="Anas Alkarmi | Director of Photography, London">
 <meta property="og:description" content="London-based director of photography working in Arabic and English. Camera and lighting credits include Al Muqabala on Al Jazeera and To Be Continued on Alaraby TV.">
-<meta property="og:image" content="https://anasalkarmi.co.uk/camera-share.jpg?v=7">
+<meta property="og:image" content="https://anasalkarmi.co.uk/camera-share.jpg?v=8">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Anas Alkarmi, director of photography in London">
+<meta property="og:image:alt" content="Anas Alkarmi’s cinematography for Al Jazeera in The Pink Lake and The Pursued">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://anasalkarmi.co.uk/camera-share.jpg?v=7">
+<meta name="twitter:image:alt" content="Anas Alkarmi’s cinematography for Al Jazeera in The Pink Lake and The Pursued">
+<meta name="twitter:image" content="https://anasalkarmi.co.uk/camera-share.jpg?v=8">
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Anas Alkarmi","alternateName":"أنس الكرمي","jobTitle":"Director of Photography","url":"https://anasalkarmi.co.uk/","knowsLanguage":["en","ar"],"email":"Anas@anasalkarmi.co.uk","workLocation":{"@type":"City","name":"London"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -630,8 +631,8 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 .reel-head{display:flex;justify-content:space-between;align-items:flex-end;gap:14px 40px;flex-wrap:wrap;margin-bottom:clamp(20px,3vw,36px)}
 .reel-head .lede{margin:0;max-width:44ch}
 .reel-player{position:relative;aspect-ratio:16/9;border-radius:8px;overflow:hidden;background:#000;border:1px solid var(--line-2);isolation:isolate}
-.reel-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.9);transform:scale(1.03);transition:transform 1.2s var(--ease),filter .6s}
-.reel-player:hover .reel-poster{transform:scale(1.06);filter:saturate(1.05)}
+.reel-poster{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.reel-player:hover .reel-poster{transform:scale(1.02)}
 .reel-scrim{position:absolute;inset:0;background:radial-gradient(ellipse at center,rgba(11,10,9,.15) 0%,rgba(11,10,9,.7) 100%);pointer-events:none}
 .reel-play{position:absolute;left:50%;top:50%;width:clamp(76px,9vw,112px);aspect-ratio:1;transform:translate(-50%,-50%);border-radius:50%;border:0;background:var(--tungsten);color:var(--ink);cursor:pointer;display:grid;place-items:center;box-shadow:0 0 0 10px rgba(255,159,67,.18),0 20px 60px rgba(0,0,0,.5);transition:transform .35s var(--ease),box-shadow .35s}
 .reel-play svg{width:42%;height:42%;margin-left:6%}
@@ -702,6 +703,15 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 
 <link rel="stylesheet" href="/camera.css">
 <script src="/camera.js" defer></script>
+<style>
+@media(max-width:900px){
+  #hero .hero-copy{width:100%;grid-template-columns:minmax(0,1fr)}
+  #hero .hero-copy>div{min-width:0}
+  #hero .hero-copy>div:first-child{container-type:inline-size}
+  #hero .hero-name{font-size:min(14.8vw,98px);font-size:min(16.75cqi,98px)}
+}
+</style>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoObject","name":"Anas Alkarmi | Cinematography showreel","description":"Anas Alkarmi filmed the salt harvest in Senegal for The Pink Lake and the interviews and presenter scenes for The Pursued. The reel also includes studio interviews and a performance at the Barbican.","creator":{"@type":"Person","name":"Anas Alkarmi","url":"https://anasalkarmi.co.uk/"},"url":"https://anasalkarmi.co.uk/#showreel","duration":"PT1M4S","encodingFormat":"video/mp4","contentUrl":"https://anasalkarmi.co.uk/reel-2026.mp4?v=8","thumbnailUrl":"https://anasalkarmi.co.uk/reel-cover.jpg?v=8","uploadDate":"2026-12-25"}</script>
 </head>
 <body>
 <div class="ctag" id="ctag" aria-hidden="true">Drag</div>
@@ -751,21 +761,20 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 <!-- HERO -->
 <section class="hero filmed-showcase" id="hero" aria-label="Intro">
   <div class="hero-media">
-    <video id="heroVid" poster="m/header-showcase-2026-10.jpg?v=5" data-reel="showcase" muted playsinline loop preload="none" aria-hidden="true">
-      <source media="(max-width:900px)" src="/mobile-header.mp4?v=5" type="video/mp4">
-      <source src="m/header-showcase-2026-10.mp4?v=5" type="video/mp4">
+    <video id="heroVid" poster="/cinematography-2026.jpg?v=8" data-reel="showcase" muted playsinline loop preload="none" aria-hidden="true">
+      <source media="(max-width:900px)" src="/mobile-header.mp4?v=8" type="video/mp4">
+      <source src="/cinematography-2026.mp4?v=8" type="video/mp4">
     </video>
-    <canvas id="heroGl" aria-hidden="true"></canvas>
+
   <div class="hero-scrim"></div>
   <div class="guide" id="guide" aria-hidden="true"></div>
-  <div class="split-tag" id="splitTag" aria-hidden="true"><div class="knob">&#8596;</div></div>
-  <span class="split-lab l" id="labL" aria-hidden="true">S-LOG3 / S-GAMUT3.CINE</span>
-  <span class="split-lab r" id="labR" aria-hidden="true">REC.709 · AA LUT</span>
+
+
+
   <div class="hud" aria-hidden="true">
     <span class="hud-c c-tl"></span><span class="hud-c c-tr"></span><span class="hud-c c-bl"></span><span class="hud-c c-br"></span>
-    <div class="hud-top"><span><span class="r">●</span> REC <span id="heroTc">00:00:00:00</span></span><span class="opt">UHD 3840×2160 · 25P · XAVC-I</span><span class="opt">ISO 800 · 180° · T2.0</span><span>5600K</span></div>
-    <div class="ai-tag" id="aiTag"><i></i>AI · directed by Anas Alkarmi</div>
-    <div class="meters" id="meters"><i></i><i></i><b>CH1 CH2</b></div>
+    <div class="hud-top"><span><span class="r">●</span> TC <span id="heroTc">00:00:00:00</span></span><span id="frameSource">The Pink Lake · Senegal</span><span class="opt">HD · 25P</span></div>
+
   </div>
   <div class="frames">
     <p>Frame lines</p>
@@ -785,7 +794,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       <p class="hero-roles"><span>Director of Photography</span></p>
     </div>
     <div class="hero-side">
-      <p>Based in London, I shoot interviews and documentaries in Arabic and English. I led the camera crew on selected episodes of Al Jazeera’s <em>Al Muqabala</em>.<span class="hero-grade-hint">Drag to compare the log simulation and finished grade.</span></p>
+      <p>Based in London, I shoot interviews and documentaries in Arabic and English. I led the camera crew on selected episodes of Al Jazeera’s <em>Al Muqabala</em>.</p>
       <div class="btns"><a class="btn hot" href="#featured">Camera work</a><a class="btn" href="#showreel" data-play>Play showreel</a></div>
     </div>
   </div>
@@ -825,7 +834,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
   <div class="pf-image"><img src="/film-pursued.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="An interview filmed for the Al Jazeera investigation The Pursued"></div>
   <div class="pf-credit"><bdi>Al Jazeera</bdi><bdi dir="ltr">2025</bdi></div>
   <h3 class="pf-card-name"><bdi>The Pursued</bdi><svg class="pf-arrow" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.8" aria-hidden="true"><path d="M5 19L19 5M6 5h13v13"/></svg></h3>
-  <div class="pf-role">Camera operator</div>
+  <div class="pf-role">Filmed interviews and presenter scenes</div>
 </a>
 <a class="pf-card" href="/work-yemen.html">
   <div class="pf-image"><img src="/film-yemen.jpg" width="1280" height="720" loading="lazy" decoding="async" alt="A woman in red speaks on camera in Stranded in Yemen"></div>
@@ -861,33 +870,32 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
       <div class="eyebrow"><span class="tc">01:00:08:00</span><span class="bar"></span><span>Showreel</span></div>
       <h2 class="h-sec rf" id="reelH" style="margin-top:14px">Show<em>reel</em></h2>
     </div>
-    <p class="lede">A minute of my cinematography, direction and editing, from the Here for Youth awards to the Asli studio and the Barbican stage.</p>
+    <p class="lede">I filmed the salt harvest in Senegal for <em>The Pink Lake</em> and the interviews and presenter scenes for <em>The Pursued</em>. The reel also features my studio work and a live performance at the Barbican.</p>
   </div>
   <div class="reel-player" id="reelPlayer" data-noedit>
-    <img class="reel-poster" src="/reel-cover.jpg?v=7" loading="lazy" alt="" aria-hidden="true">
+    <img class="reel-poster" src="/reel-cover.jpg?v=8" loading="lazy" alt="" aria-hidden="true">
     <div class="reel-scrim"></div>
     <button type="button" class="reel-play" id="reelPlay" aria-label="Play the showreel"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="currentColor"/></svg></button>
-    <div class="reel-meta"><span class="rec">●</span> SHOWREEL <span class="sep">·</span> <span id="reelDur">1:00</span> <span class="sep">·</span> HD</div>
-    <div class="reel-fallback" id="reelFallback" hidden><p>Try the direct video link.</p><a class="btn hot" id="reelOut" href="/reel-2026.mp4?v=7">Open video ↗</a></div>
+    <div class="reel-meta"><span class="rec">●</span> SHOWREEL <span class="sep">·</span> <span id="reelDur">1:04</span> <span class="sep">·</span> HD</div>
+    <div class="reel-fallback" id="reelFallback" hidden><p>Try the direct video link.</p><a class="btn hot" id="reelOut" href="/reel-2026.mp4?v=8">Open video ↗</a></div>
   </div>
-  <p class="reel-foot"><a id="reelLink" href="/reel-2026.mp4?v=7" target="_blank" rel="noopener">Open the video · 1080p ↗</a><a href="/work.html#camera">Camera credits ↗</a></p>
-  <details id="reel-chapters" data-noedit><summary>Scenes, credits and project links</summary>
-    <p>Choose a time to play a scene. Follow the arrows for individual credits. The soundtrack blends original music, location sound and a live orchestral performance. There is no dialogue.</p>
-    <ol><li><a class="cue-time" href="/reel-2026.mp4?v=7#t=0" data-play data-cue="0" aria-label="Play Here for Youth · 2026 at 00:00.0">▶ 00:00.0</a><a href="/work-youth.html"><b>Here for Youth · 2026</b><span>Full production ↗</span></a></li>
-<li><a class="cue-time" href="/reel-2026.mp4?v=7#t=7.8" data-play data-cue="7.8" aria-label="Play Backstage at the awards at 00:07.8">▶ 00:07.8</a><a href="/work-youth.html"><b>Backstage at the awards</b><span>Interviews ↗</span></a></li>
-<li><a class="cue-time" href="/reel-2026.mp4?v=7#t=10.56" data-play data-cue="10.56" aria-label="Play Asli at 00:10.6">▶ 00:10.6</a><a href="/work-asli.html"><b>Asli</b><span>DoP &amp; lighting ↗</span></a></li>
-<li><a class="cue-time" href="/reel-2026.mp4?v=7#t=16.8" data-play data-cue="16.8" aria-label="Play Maathen · Cumbernauld at 00:16.8">▶ 00:16.8</a><a href="/work-maathen.html"><b>Maathen · Cumbernauld</b><span>Post-production ↗</span></a></li>
-<li><a class="cue-time" href="/reel-2026.mp4?v=7#t=21" data-play data-cue="21" aria-label="Play Maathen · Opening titles at 00:21.0">▶ 00:21.0</a><a href="/work-maathen.html"><b>Maathen · Opening titles</b><span>3D titles ↗</span></a></li>
-<li><a class="cue-time" href="/reel-2026.mp4?v=7#t=24" data-play data-cue="24" aria-label="Play Oxford Centre for Islamic Studies at 00:24.0">▶ 00:24.0</a><a href="/work-murad.html"><b>Oxford Centre for Islamic Studies</b><span>Camera &amp; grade ↗</span></a></li>
-<li><a class="cue-time" href="/reel-2026.mp4?v=7#t=26.8" data-play data-cue="26.8" aria-label="Play The Gravedigger at 00:26.8">▶ 00:26.8</a><a href="/work-gravedigger.html"><b>The Gravedigger</b><span>Edit &amp; grade ↗</span></a></li>
-<li><a class="cue-time" href="/reel-2026.mp4?v=7#t=30" data-play data-cue="30" aria-label="Play Under Fire at 00:30.0">▶ 00:30.0</a><a href="/work-underfire.html"><b>Under Fire</b><span>Trailer edit, graphics &amp; sound ↗</span></a></li>
-<li><a class="cue-time" href="/reel-2026.mp4?v=7#t=34.4" data-play data-cue="34.4" aria-label="Play To Be Continued at 00:34.4">▶ 00:34.4</a><a href="/work-tbc.html"><b>To Be Continued</b><span>Camera &amp; lighting ↗</span></a></li>
-<li><a class="cue-time" href="/reel-2026.mp4?v=7#t=37.2" data-play data-cue="37.2" aria-label="Play Alrihla at 00:37.2">▶ 00:37.2</a><a href="/work-alrihla.html"><b>Alrihla</b><span>Director of photography ↗</span></a></li>
-<li><a class="cue-time" href="/reel-2026.mp4?v=7#t=40.2" data-play data-cue="40.2" aria-label="Play The Barbican at 00:40.2">▶ 00:40.2</a><span class="cue-text"><b>The Barbican</b><span>Backstage and performance</span></span></li>
-<li><a class="cue-time" href="/reel-2026.mp4?v=7#t=46.8" data-play data-cue="46.8" aria-label="Play London Arab Orchestra · Cello at 00:46.8">▶ 00:46.8</a><a href="/work-lao.html"><b>London Arab Orchestra · Cello</b><span>Multicam direction ↗</span></a></li>
-<li><a class="cue-time" href="/reel-2026.mp4?v=7#t=48.6" data-play data-cue="48.6" aria-label="Play London Arab Orchestra at 00:48.6">▶ 00:48.6</a><a href="/work-lao.html"><b>London Arab Orchestra</b><span>Multicam direction, edit &amp; grade ↗</span></a></li>
-<li><a class="cue-time" href="/reel-2026.mp4?v=7#t=55.2" data-play data-cue="55.2" aria-label="Play Here for Youth · Winners at 00:55.2">▶ 00:55.2</a><a href="/work-youth.html"><b>Here for Youth · Winners</b><span>Full production ↗</span></a></li>
-<li><a class="cue-time" href="/reel-2026.mp4?v=7#t=56.4" data-play data-cue="56.4" aria-label="Play Anas Alkarmi at 00:56.4">▶ 00:56.4</a><a href="#contact"><b>Anas Alkarmi</b><span>Contact details ↗</span></a></li>
+  <p class="reel-foot"><a id="reelLink" href="/reel-2026.mp4?v=8" target="_blank" rel="noopener">Open the video · 1080p ↗</a><a href="/work.html#camera">Camera credits ↗</a></p>
+  <details id="reel-chapters" data-noedit><summary>Scenes and camera credits</summary>
+    <p>Choose a time to play a scene or a title to see the full project. The reel has music and sound effects throughout, with no dialogue.</p>
+    <ol>
+<li><a class="cue-time" href="/reel-2026.mp4?v=8#t=0" data-play data-cue="0" aria-label="Play The Pink Lake at 00:00.0">▶ 00:00.0</a><a href="/work-pink-lake.html"><b>The Pink Lake</b><span>Lead cinematographer · Al Jazeera Documentary ↗</span></a></li>
+<li><a class="cue-time" href="/reel-2026.mp4?v=8#t=6.4" data-play data-cue="6.4" aria-label="Play The salt harvest at 00:06.4">▶ 00:06.4</a><a href="/work-pink-lake.html"><b>The salt harvest</b><span>Aerial view and close-up · Senegal ↗</span></a></li>
+<li><a class="cue-time" href="/reel-2026.mp4?v=8#t=10" data-play data-cue="10" aria-label="Play The Pursued at 00:10.0">▶ 00:10.0</a><a href="/work-pursued.html"><b>The Pursued</b><span>Presenter sequences · Al Jazeera ↗</span></a></li>
+<li><a class="cue-time" href="/reel-2026.mp4?v=8#t=17.2" data-play data-cue="17.2" aria-label="Play On location at 00:17.2">▶ 00:17.2</a><a href="/work-pursued.html"><b>On location</b><span>The Pursued · Presenter and interview portraits ↗</span></a></li>
+<li><a class="cue-time" href="/reel-2026.mp4?v=8#t=25" data-play data-cue="25" aria-label="Play Across the table at 00:25.0">▶ 00:25.0</a><a href="/work-pursued.html"><b>Across the table</b><span>The Pursued · Interview coverage ↗</span></a></li>
+<li><a class="cue-time" href="/reel-2026.mp4?v=8#t=29.2" data-play data-cue="29.2" aria-label="Play Oxford Centre for Islamic Studies at 00:29.2">▶ 00:29.2</a><a href="/work-murad.html"><b>Oxford Centre for Islamic Studies</b><span>Cinematography and colour grading ↗</span></a></li>
+<li><a class="cue-time" href="/reel-2026.mp4?v=8#t=36.48" data-play data-cue="36.48" aria-label="Play Asli at 00:36.5">▶ 00:36.5</a><a href="/work-asli.html"><b>Asli</b><span>Director of photography and lighting · Arabi21 ↗</span></a></li>
+<li><a class="cue-time" href="/reel-2026.mp4?v=8#t=40.6" data-play data-cue="40.6" aria-label="Play To Be Continued at 00:40.6">▶ 00:40.6</a><a href="/work-tbc.html"><b>To Be Continued</b><span>Camera and lighting · Alaraby TV ↗</span></a></li>
+<li><a class="cue-time" href="/reel-2026.mp4?v=8#t=42.2" data-play data-cue="42.2" aria-label="Play Alrihla at 00:42.2">▶ 00:42.2</a><a href="/work-alrihla.html"><b>Alrihla</b><span>Director of photography · Wael Al-Dahdouh ↗</span></a></li>
+<li><a class="cue-time" href="/reel-2026.mp4?v=8#t=46" data-play data-cue="46" aria-label="Play The Barbican at 00:46.0">▶ 00:46.0</a><span class="cue-text"><b>The Barbican</b><span>Live performance · Middle East Eye</span></span></li>
+<li><a class="cue-time" href="/reel-2026.mp4?v=8#t=50.68" data-play data-cue="50.68" aria-label="Play The Pursued · Lamplight at 00:50.7">▶ 00:50.7</a><a href="/work-pursued.html"><b>The Pursued · Lamplight</b><span>Tamer Almisshal at his desk ↗</span></a></li>
+<li><a class="cue-time" href="/reel-2026.mp4?v=8#t=54.4" data-play data-cue="54.4" aria-label="Play The Pink Lake · Dusk at 00:54.4">▶ 00:54.4</a><a href="/work-pink-lake.html"><b>The Pink Lake · Dusk</b><span>Lead cinematographer · Senegal ↗</span></a></li>
+<li><a class="cue-time" href="/reel-2026.mp4?v=8#t=60.4" data-play data-cue="60.4" aria-label="Play Anas Alkarmi at 01:00.4">▶ 01:00.4</a><a href="#contact"><b>Anas Alkarmi</b><span>Contact details ↗</span></a></li>
 </ol>
   </details>
 </section>
@@ -1469,8 +1477,8 @@ vec2 cover(vec2 uv,vec2 res,vec2 vid){float ra=res.x/res.y,rv=vid.x/vid.y;vec2 s
 `;
 
 /* ---------- HERO ---------- */
-const hero=$('#hero'), hv=$('#heroVid'), hc=$('#heroGl'), heroTc=$('#heroTc'), splitTag=$('#splitTag');
-let split=.4, splitT=.4, userSplit=false, lastUser=0, heroVisible=true;
+const hero=$('#hero'), hv=$('#heroVid'), heroTc=$('#heroTc');
+let heroVisible=true;
 // Keep the camera reel on repeat in both languages.
 let userPaused=RM||!!navigator.connection?.saveData;
 const toggle=$('#heroToggle'), cover=$('.hero-media');
@@ -1478,51 +1486,34 @@ function resumeCover(){if(!userPaused&&heroVisible&&!document.hidden)hv.play().c
 function reflectCover(){toggle.setAttribute('aria-label',hv.paused?'Play background video':'Pause background video')}
 hv.addEventListener('playing',reflectCover);hv.addEventListener('pause',reflectCover);reflectCover();
 toggle.addEventListener('click',()=>{userPaused=!hv.paused;if(userPaused)hv.pause();else resumeCover();reflectCover()});
-const heroShotFocus=[[2.96,0.09],[5.36,0.34],[7.32,0.5],[10.36,0.5],[12.96,0.32],[15.0,0.03],[17.28,0.5],[19.8,0.5],[22.24,0.06],[25.0,0.295]];
+const heroShotFocus=[[3.2,0.6],[5.64,0.64],[8.08,0.53],[10.12,0.66],[12.08,0.38],[13.84,0.32],[16.08,0.343],[18.08,0.325],[20.56,0.5],[22.8,0.49],[25.2,0.5],[28.0,0.46]];
+const heroSourceNames=['The Pink Lake · Senegal','The Pursued · Al Jazeera','The Pink Lake · Senegal','The Pursued · Al Jazeera','The Pursued · Al Jazeera','The Pursued · Al Jazeera','Alrihla · Wael Al-Dahdouh','Asli · Arabi21','The Barbican · London','The Pink Lake · Senegal','The Pink Lake · Senegal','The Pink Lake · Senegal'];
+const frameSource=document.getElementById('frameSource');
 hv.addEventListener('error',()=>{toggle.hidden=true});
 document.addEventListener('visibilitychange',()=>{if(document.hidden)hv.pause();else resumeCover()});
 hero.classList.add('filmed-showcase');
-const HFS=`precision mediump float;varying vec2 v;uniform sampler2D t;uniform vec2 res,vid;uniform float sp,finished,focus;${COMMON}
-vec3 grade(vec3 c){float l=luma(c);c=mix(c,c*vec3(1.05,1.0,.93),smoothstep(.45,1.,l));c=mix(c,c*vec3(.93,1.0,1.07),1.-smoothstep(.0,.42,l));c=(c-.42)*1.07+.42;return c;}
-void main(){vec2 uv=cover(v,res,vid);uv.y=1.-uv.y;vec2 d=v-.5;float r2=dot(d,d);
-if(finished>.5){float crop=min(1.,(res.x/res.y)/(vid.x/vid.y));uv.x+=(focus-.5)*(1.-crop);gl_FragColor=vec4(texture2D(t,uv).rgb,1.);return;}
-vec2 ca=d*.0035*r2*4.;vec3 c=vec3(texture2D(t,uv+ca).r,texture2D(t,uv).g,texture2D(t,uv-ca).b);
-vec3 col=v.x<sp?logify(c):grade(c);
-col*=1.-r2*.85;
-float px=1./res.x;float line=1.-smoothstep(0.,1.6*px,abs(v.x-sp));col=mix(col,vec3(1.,.78,.5),line*.85);
-gl_FragColor=vec4(col,1.);}`;
-let hg=null;
-let irisDone=false;watch(cover,v=>{heroVisible=v;if(v&&!irisDone&&!RM){irisDone=true;hero.classList.add('iris')}if(v){resumeCover()}else hv.pause()});
-function setSplitFromX(clientX){const r=hero.getBoundingClientRect();splitT=clamp((clientX-r.left)/r.width,0,1);userSplit=true;lastUser=performance.now()}
-hero.addEventListener('pointermove',e=>{if(e.pointerType==='mouse')setSplitFromX(e.clientX)});
-let hDrag=null;
-hero.addEventListener('pointerdown',e=>{if(e.target.closest('button,a'))return;hDrag={x:e.clientX,y:e.clientY,active:e.pointerType==='mouse'};if(e.pointerType==='mouse')setSplitFromX(e.clientX)});
-hero.addEventListener('pointermove',e=>{if(!hDrag||e.pointerType==='mouse')return;const dx=e.clientX-hDrag.x,dy=e.clientY-hDrag.y;if(!hDrag.active&&Math.abs(dx)>8&&Math.abs(dx)>Math.abs(dy))hDrag.active=true;if(hDrag.active)setSplitFromX(e.clientX)});
-addEventListener('pointerup',()=>hDrag=null);addEventListener('pointercancel',()=>hDrag=null);
-tagZone(hero,'Filmed showcase');
-$$('.frames button,.hero a').forEach(el=>{el.addEventListener('pointerenter',()=>ctag.classList.remove('on'));el.addEventListener('pointerleave',()=>{if(FINE&&hero.matches(':hover'))ctag.classList.add('on')})});
-const meters=$$('#meters i');
-function heroLoop(t){
-  requestAnimationFrame(heroLoop);
-  if(!heroVisible||document.hidden)return;
-  const now=performance.now();
-  if(!userSplit||now-lastUser>6000){userSplit=false;splitT=RM?.4:.4+Math.sin(now/2600)*.16}
-  split=lerp(split,splitT,.12);
-  hero.style.setProperty('--split',split.toFixed(4));
-  if(hv.readyState>=1)heroTc.textContent=tc(hv.currentTime,3600*0+0);
-  if(!RM&&(t|0)%3===0)meters.forEach((m,i)=>m.style.setProperty('--v',(38+Math.random()*48-(i*6))+'%'));
-  // Keep the subject in view when a portrait screen crops the landscape footage.
-  const heroFocus=hv.dataset.reel==='showcase'&&cover.clientWidth/cover.clientHeight<1.57?(heroShotFocus.find(shot=>hv.currentTime<shot[0])||[25,.295])[1]:.5;
-  hv.style.objectPosition=(heroFocus*100)+'% 50%';
-  if(hv.dataset.reel==='showcase')return;
-  if(hg===null){hg=makeGL(hc,HFS)||false;if(hg)hero.classList.add('gl')}
-  if(!hg)return;
-  const gl=hg.gl;const [w,h]=fit(hc,1.5);gl.viewport(0,0,w,h);
-  if(!upload(hg,hv))return;
-  gl.uniform2f(hg.U.res,w,h);gl.uniform2f(hg.U.vid,hv.videoWidth||1280,hv.videoHeight||720);gl.uniform1f(hg.U.sp,split);gl.uniform1f(hg.U.finished,hv.dataset.reel==='showcase'?1:0);gl.uniform1f(hg.U.focus,heroFocus);
-  gl.drawArrays(gl.TRIANGLE_STRIP,0,4);
+watch(cover,show=>{heroVisible=show;if(show)resumeCover();else hv.pause()});
+// Use the timestamp of the displayed frame so the caption and crop change on the cut.
+function showCoverFrame(t){
+  const ix=heroShotFocus.findIndex(([end])=>t+.0001<end);
+  const index=ix<0?heroShotFocus.length-1:ix;
+  const title=heroSourceNames[index];
+  if(frameSource.textContent!==title)frameSource.textContent=title;
+  const pos=cover.clientWidth/cover.clientHeight<1.57?heroShotFocus[index][1]:.5;
+  const target=(pos*100)+'% 50%';
+  if(hv.style.objectPosition!==target)hv.style.objectPosition=target;
+  heroTc.textContent=tc(t+.0001,0);
 }
-requestAnimationFrame(heroLoop);
+function followCover(_,frame){
+  if(heroVisible&&!document.hidden)showCoverFrame(frame.mediaTime);
+  hv.requestVideoFrameCallback(followCover);
+}
+const updateCover=()=>showCoverFrame(hv.currentTime);
+if(hv.requestVideoFrameCallback)hv.requestVideoFrameCallback(followCover);
+else hv.addEventListener('timeupdate',updateCover);
+hv.addEventListener('seeked',updateCover);
+window.addEventListener('resize',updateCover);
+updateCover();
 resumeCover();
 
 /* frame lines */
@@ -1547,16 +1538,16 @@ requestAnimationFrame(mqLoop);
 
 /* ---------- SHOWREEL ---------- */
 (()=>{const box=$('#reelPlayer');if(!box)return;const btn=$('#reelPlay'),fb=$('#reelFallback');
-  let REEL=SITE.reel||'/reel-2026.mp4?v=7';
+  let REEL=SITE.reel||'/reel-2026.mp4?v=8';
   function embed(u){let m=u.match(/vimeo\.com\/(?:video\/)?(\d+)(?:\/([0-9a-f]+))?/i);const h=(u.match(/[?&]h=([0-9a-f]+)/i)||[])[1];
     if(m)return `https://player.vimeo.com/video/${m[1]}?${(m[2]||h)?'h='+(m[2]||h)+'&':''}autoplay=1&title=0&byline=0&portrait=0&dnt=1`;
     m=u.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|embed\/|shorts\/))([\w-]{6,})/i);if(m)return `https://www.youtube-nocookie.com/embed/${m[1]}?autoplay=1&rel=0`;return null}
   let player;
   function setReel(u){
-    REEL=u||'/reel-2026.mp4?v=7';if(player){player.remove();player=null}
+    REEL=u||'/reel-2026.mp4?v=8';if(player){player.remove();player=null}
     fb.hidden=true;box.classList.remove('playing');
     $$('#reelOut,#reelLink').forEach(a=>a.href=REEL);
-    const originalReel=REEL==='/reel-2026.mp4?v=7'||REEL==='reel-2026.mp4?v=7';
+    const originalReel=REEL==='/reel-2026.mp4?v=8'||REEL==='reel-2026.mp4?v=8';
     $('.reel-meta',box).hidden=!originalReel;
     $('#reel-chapters').hidden=!originalReel;
   }
@@ -1575,7 +1566,7 @@ requestAnimationFrame(mqLoop);
         player.addEventListener('ended',()=>{box.classList.remove('playing');player.remove();player=null;btn.focus({preventScroll:true})});
         new IntersectionObserver(([x],io)=>{if(!x.target.isConnected)return io.disconnect();if(!x.isIntersecting&&!document.pictureInPictureElement&&!document.fullscreenElement)x.target.pause()}).observe(player)
       }
-      player.title='Anas Alkarmi • Camera, direction and post-production • 2026 showreel';player.setAttribute('aria-label',player.title);box.append(player);
+      player.title='Anas Alkarmi • Director of Photography • 2026 showreel';player.setAttribute('aria-label',player.title);box.append(player);
     }
     box.classList.add('playing');
     const cue=e.currentTarget.dataset.cue;
@@ -1949,7 +1940,7 @@ $('#rewind').addEventListener('click',()=>scrollTo({top:0,behavior:RM?'auto':'sm
 })();
 
 // AI shot tag on the header reel: shown only while an AI-generated shot is on screen
-(()=>{const v=document.getElementById('heroVid'),t=document.getElementById('aiTag');if(!v||!t)return;const R=[[12.16,14.56],[21.56,23.96]];const f=()=>{const c=v.currentTime;t.classList.toggle('on',v.dataset.reel==='original'&&R.some(r=>c>=r[0]&&c<r[1]));requestAnimationFrame(f)};requestAnimationFrame(f)})();
+
 </script>
 <script>
 (()=>{const sec=document.getElementById('set');let boot=false;
