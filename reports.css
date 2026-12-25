@@ -1,0 +1,74 @@
+/* Medwan and the Middle East Eye edit portfolio */
+.pf-feature.report-links {background:transparent;scroll-margin-top:80px}
+.pf-feature.report-links .pf-container {padding-block:0}
+.pf-feature.report-links .pf-container::after {display:none}
+.report-links .report-pair {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(20px,3vw,42px);padding-block:clamp(26px,4vw,64px);border-block:1px solid var(--pf-line)}
+.report-links .pf-card {display:grid;grid-template-columns:minmax(104px,42%) minmax(0,1fr);align-items:center;gap:clamp(16px,2vw,28px)}
+.report-links .pf-credit {margin:0 0 9px;display:block;font-size:12px;letter-spacing:.05em}
+.report-links .pf-card .pf-card-name {font-size:clamp(26px,2.4vw,38px)}
+.report-links:lang(ar) .pf-card .pf-card-name {font-size:clamp(22px,2vw,32px);letter-spacing:0}
+.report-links:lang(ar) .pf-credit {font-size:16px;line-height:1.5}
+.report-links .pf-role {font-size:15px;line-height:1.45}
+.report-links .pf-image {width:100%}
+.news-strip {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:3px}
+.news-strip img {min-height:0;min-width:0}
+.report-collection {padding-bottom:8px}
+.report-collection .pf-title {align-items:start;flex-direction:column;margin:clamp(8px,1.6vw,28px) 0 23px}
+.report-collection .pf-title h1 {font-size:clamp(55px,7vw,108px);max-width:100%}
+.report-collection:lang(ar) .pf-title h1 {font-size:clamp(36px,5.3vw,76px)}
+.report-collection .report-byline {font-size:clamp(17px,1.3vw,21px);line-height:1.55;color:var(--pf-muted);max-width:66ch}
+.report-jumps {display:flex;gap:8px;flex-wrap:wrap;margin-block:8px 24px}
+.report-jumps .pf-pill {padding-inline:16px;font-size:14px}
+.report-jumps .pf-pill[aria-current=true] {color:#17110a;border-color:var(--pf-gold);background:var(--pf-gold)}
+.news-edit,.medwan-first {padding-block:clamp(29px,4vw,58px);border-top:1px solid var(--pf-line);scroll-margin-top:12px}
+.news-edit .pf-overview h2,.medwan-first h2 {font:900 clamp(37px,3.55vw,58px)/1.02 var(--pf-title);text-transform:uppercase;text-wrap:balance;overflow-wrap:anywhere}
+.news-edit:lang(ar) .pf-overview h2,.medwan-first:lang(ar) h2 {font-size:clamp(28px,3vw,43px);line-height:1.35;font-weight:700}
+.news-edit .pf-credit,.medwan-first .pf-credit {margin:0 0 12px}
+.news-edit .pf-story>p,.medwan-first .pf-story>p {margin:18px 0 0;max-width:49ch;font-size:17px}
+.news-edit .pf-actions {display:flex;gap:8px 20px;align-items:center}
+.news-edit .pf-media :is(video,img) {max-height:min(72vh,705px);object-fit:contain;aspect-ratio:auto}
+.news-edit.portrait .pf-media video {width:auto;max-width:100%;aspect-ratio:9/16;max-height:min(74vh,685px);margin-inline:auto;background:#0c0b0a}
+.news-edit.portrait .vertical-frame {background:#141210;border-radius:8px;display:flex;justify-content:center;overflow:hidden}
+.pf-page .report-collection .pf-siblings {margin-top:0}
+.medwan-first {margin-top:clamp(24px,4vw,55px);padding-bottom:0}
+.medwan-title .pf-sub {font-size:18px}
+.pf-page .report-return {color:var(--pf-gold);font-size:15px;min-height:44px;display:inline-flex;align-items:center;text-decoration:underline;text-underline-offset:5px}
+@media(max-width:980px){
+ .report-links .pf-card {display:flex;align-items:stretch;flex-direction:column;gap:15px}
+ .report-links .pf-credit {margin-bottom:6px}
+ .news-edit .pf-story>p,.medwan-first .pf-story>p {margin:0}
+ .news-edit .pf-actions {margin-top:12px}
+ .news-edit .pf-credit,.medwan-first .pf-credit {margin-bottom:7px}
+ .news-edit.portrait .pf-media video {max-height:min(66vh,560px)}
+}
+@media(max-width:650px){
+ .report-links .report-pair {grid-template-columns:minmax(0,1fr);gap:24px}
+ .report-links .pf-card {display:grid;grid-template-columns:35% minmax(0,1fr);align-items:center;gap:14px}
+ .report-links .pf-card .pf-card-name {font-size:clamp(22px,6vw,28px)}
+ .report-links:lang(ar) .pf-card .pf-card-name {font-size:21px}
+ .report-links .pf-credit {font-size:11px;letter-spacing:.025em}
+ .report-links:lang(ar) .pf-credit {font-size:14px}
+ .report-links .pf-role {font-size:14px;margin-top:5px}
+ .report-links .pf-card-name .pf-arrow {width:16px;height:16px}
+ .report-links .pf-image {aspect-ratio:1.24}
+ .report-jumps {margin-bottom:14px;gap:6px}
+ .report-jumps .pf-pill {font-size:14px;min-height:42px;padding:9px 13px}
+ .report-collection .pf-tags {font-size:12px}
+ .news-edit .pf-media figcaption {margin-top:8px}
+ .report-collection .pf-title {gap:12px;margin-bottom:18px}
+ .report-collection .pf-crumbs {padding:10px 0 16px}
+ .news-edit .pf-story>p,.medwan-first .pf-story>p {font-size:16px}
+}
+@media(prefers-reduced-motion:reduce){.report-links .pf-image img {transition:none}}
+
+.pf-page .preview-stage {position:relative;max-width:100%;border-radius:8px}
+.pf-page .preview-start {position:absolute;inset:0;width:100%;height:100%;border:0;background:linear-gradient(25deg,rgba(0,0,0,.32),transparent 36%);cursor:pointer;display:flex;direction:ltr;align-items:flex-end;justify-content:flex-start;padding:clamp(12px,1.6vw,22px);border-radius:8px}
+.pf-page .preview-start span {display:grid;place-items:center;width:clamp(44px,4.1vw,62px);aspect-ratio:1;border-radius:50%;background:#0a0907bf;border:1px solid #fffb;color:#fff;transition:background .2s,color .2s}
+.pf-page .preview-start:hover span,.pf-page .preview-start:focus-visible span {background:var(--pf-gold);color:#0b0a09;border-color:var(--pf-gold)}
+.pf-page .preview-stage:has(video[controls]) .preview-start {display:none}
+.pf-page .preview-stage video:focus-visible {outline:2px solid var(--pf-gold);outline-offset:3px}
+.pf-page .news-edit.portrait .preview-stage {width:min(41.625vh,385px)}
+.pf-page .news-edit.portrait video {width:100%}
+.pf-page .medwan-first .pf-media video {aspect-ratio:16/9}
+@media(max-width:650px){.report-jumps{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.report-jumps .pf-pill{justify-content:center}.pf-page .news-edit.portrait .preview-stage{width:min(37.125vh,315px)}}
+@media(max-width:370px){.report-collection .pf-title h1{font-size:clamp(40px,14vw,52px)}.report-collection:lang(ar) .pf-title h1{font-size:34px}.report-links .pf-card-name .pf-arrow{display:none}}
