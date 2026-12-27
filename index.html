@@ -39,7 +39,7 @@
   --bone:#EDE6DA; --ash:#A39B8F; --dim:#6E675E;
   --tungsten:#FF9F43; --tungsten-2:#FFC27A; --daylight:#8FB8FF; --rec:#FF3B30;
   --kelvin:linear-gradient(90deg,#FF7A1A 0%,#FFB765 26%,#FFF0DC 50%,#D4E3FF 74%,#8FB8FF 100%);
-  --lab-doc:#7FA3DE; --lab-live:#E39B55; --lab-studio:#C4B393; --lab-ad:#D9798A; --lab-gfx:#A28BDB;
+  --lab-doc:#7FA3DE; --lab-live:#E39B55; --lab-studio:#C4B393; --lab-gfx:#A28BDB;
   --f-display:'Big Shoulders Display','Big Shoulders','Oswald','Arial Narrow','Roboto Condensed','DejaVu Sans Condensed',sans-serif;
   --f-stencil:'Big Shoulders Stencil Display','Big Shoulders Stencil','Big Shoulders Display','Oswald','Arial Narrow',sans-serif;
   --f-body:'Instrument Sans',ui-sans-serif,'Segoe UI',Helvetica,Arial,sans-serif;
@@ -906,7 +906,7 @@ input[type=range]::-moz-range-thumb{width:16px;height:16px;border-radius:50%;bac
 </section>
 <section id="breakdowns" class="pf-feature sb-home" lang="en" aria-labelledby="sb-home-title" data-noedit>
 <div class="pf-container"><div class="sb-group"><div class="sb-home-intro">
-<div class="sb-tally">13 projects <i aria-hidden="true"></i> 108 frames</div>
+<div class="sb-tally">11 projects <i aria-hidden="true"></i> 92 frames</div>
 <h2 id="sb-home-title"><a href="/breakdowns.html">Shot breakdowns</a></h2>
 <p>A boat on the Pink Lake, three cameras in the studio and the timber roof at Oxford.</p>
 <a class="sb-dest" href="/breakdowns.html">Explore the breakdowns <svg aria-hidden="true" class="sb-icon sb-flow" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.7"><path d="M5 19 19 5M5 5h14v14"/></svg></a></div>
@@ -1630,8 +1630,6 @@ const P=SITE.projects||[
  {id:'realtalk',t:'Real Talk',sub:'Podcast',client:'Middle East Eye',year:'2025',type:'Podcast',c:'--lab-studio',role:'Edit · Thumbnails · Vertical reels',fmt:'Long-form · 9:16 reels · 1:1 social',note:'Long-form conversations cut for YouTube, packaged with thumbnail sets and vertical reels for every episode.',img:'m/s_realtalk.jpg',file:'REALTALK_EP_CAM_B.jpg',res:'1920×1080 · 25P',dur:60,gfx:'Thumbnail system'},
  {id:'niqash',t:'Niqash',sub:'Podcast graphics package',client:'Al-Arab in UK',year:'2026',type:'Motion design',c:'--lab-gfx',role:'Graphics package · Motion design',fmt:'Intro · outro · transitions · music',note:'A complete motion identity for a political talk podcast: animated intro and outro, waveform motifs and transitions, delivered as editable templates.',v:'m/p_niqash.mp4',file:'NIQASH_MOTION_V2.mov',res:'1920×1080 · 25P',dur:38,gfx:'Motion package'},
  {id:'asli',t:'Asli',sub:'Studio interview series',client:'Arabi21',year:'2025',type:'Studio series',c:'--lab-studio',role:'DoP · Lighting · 3-camera studio',fmt:'Presenter · Guest · Wide · 4K S-Log3',note:'Long-form conversations on a navy set: bouclé armchairs, a warm practical lamp and teal-lit windows behind the guest for separation.',v:'m/p_asli.mp4',file:'ASLI_GUEST_826_0121.MXF',res:'3840×2160 · 25P',dur:88},
- {id:'cookies',t:'Crack Cookies',sub:'Product films for social',client:'Crack Cookies',year:'2025',type:'Commercial',c:'--lab-ad',role:'DoP · Product lighting · Edit',fmt:'Macro · top-down · third angle · 9:16',note:'Colour-blocked product films built for vertical feeds, shot on three angles including macro and a top-down rig.',v:'m/p_cookies.mp4',file:'CRACK_COOKIES_V5_916.mov',res:'1080×1920 · 25P',dur:6},
- {id:'p21',t:'P21 Brunch',sub:'Palestinian brunch pop-up',client:'P21 Gallery',year:'2025',type:'Commercial',c:'--lab-ad',role:'Camera · Food & product',fmt:'Slider · close-ups · 4K',note:'Hand-painted ceramics, mezze and Palestine Cola at a London gallery café, shot slow and close for social.',v:'m/p_p21.mp4',file:'P21_BRUNCH_C4356.MP4',res:'3840×2160 · 25P',dur:40}
 ];
 const editSec=$('#work'), tlView=$('#tlView'), tlTrack=$('#tlTrack'), monItems=$('#monItems'), meta=$('#meta');
 editSec.style.setProperty('--n',P.length);
@@ -1672,7 +1670,7 @@ function monYt(d,p,i){const m=p.v?`<video muted playsinline loop preload="none" 
 buildMon();
 let monEls=$$('.mon-item',monItems);const monTc=$('#monTc'), monName=$('#monName'), monFmt=$('#monFmt'), phTc=$('#phTc');
 let active=-1, editVisible=false, scrubbing=0, lastProg=-1;
-const projectPages=new Set(["muqabala", "lao", "underfire", "tbc", "jumblatt", "murad", "alrihla", "maathen", "aynhawd", "prc", "explainers", "medwan", "alhiwar", "quran", "realtalk", "niqash", "gravedigger", "asli", "cookies", "p21"]);
+const projectPages=new Set(["muqabala", "lao", "underfire", "tbc", "jumblatt", "murad", "alrihla", "maathen", "aynhawd", "prc", "explainers", "medwan", "alhiwar", "quran", "realtalk", "niqash", "gravedigger", "asli"]);
 function renderMeta(i){const p=P[i];
   meta.classList.remove('swap');void meta.offsetWidth;meta.classList.add('swap');
   meta.innerHTML=`<div class="idx"><span class="lab" style="--c:var(${p.c})"></span>${String(i+1).padStart(2,'0')} / ${String(P.length).padStart(2,'0')} · ${escT(p.type.toUpperCase())}</div>
@@ -1930,7 +1928,7 @@ const EDL=SITE.edl||[
  ['MEE','OBORNE UNSCRIPTED'],['MEE','MIDDLEMEN · 5-PART SERIES'],['MEE','EXPLAINERS · GOLAN HEIGHTS, YEMEN, GAZA'],['MEE','PROFILES · MARCO RUBIO, ASSAD'],['MEE','SUDAN · THE UAE GOLD RUSH'],['MEE','MEMBERSHIP LAUNCH PROMO'],
  ['ALRIHLA','STUDIO INTERVIEW SERIES'],['ASLI','INTERVIEW SERIES'],['ARABI21','PILOT EPISODES'],['THMANYAH','FOOTBALL SHOW PILOT'],['AUK','NIQASH · PODCAST + GRAPHICS PACKAGE'],['AUK','ARAB PODCAST'],
  ['LAO','LONDON ARAB ORCHESTRA · CONCERT FILM'],['PRC','NAMING GENOCIDE · CONFERENCE'],['MCF','CONFERENCE 2025'],['H.APPEAL','FUNDRAISING DINNERS · 6 VENUES'],['ZAMZAM','EVENT FILM'],['ALHIWAR','STAGE EVENT'],
- ['MAATHEN','MOSQUE DOCUMENTARY SERIES'],['QURAN','EDITING & MOTION GRAPHICS · 21 EPISODES'],['CRACK','CRACK COOKIES · PRODUCT FILMS'],['IMPACT','PROPERTY MARKETING FILMS']
+ ['MAATHEN','MOSQUE DOCUMENTARY SERIES'],['QURAN','EDITING & MOTION GRAPHICS · 21 EPISODES'],['IMPACT','PROPERTY MARKETING FILMS']
 ];
 HOOK.EDL=EDL;(HOOK.edl=()=>{let rec=3600,src=0,html=`<div class="hd">TITLE: ANAS_ALKARMI_SELECTS_2024-2026<br>FCM: NON-DROP FRAME</div><br>`;let s=7;const rnd=()=>{s=(s*9301+49297)%233280;return s/233280};
  EDL.forEach(([reel,name],i)=>{const d=8+Math.floor(rnd()*40)+rnd();const sIn=src+rnd()*30;
