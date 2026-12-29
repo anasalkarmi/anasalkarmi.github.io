@@ -1,0 +1,49 @@
+/* The documentary keeps the portfolio’s typography, colours and RTL layout. */
+.sib-feature {display:grid;grid-template-columns:minmax(0, .87fr) minmax(0, 1fr);gap:clamp(24px,4.4vw,78px);align-items:center;border-top:1px solid var(--pf-line);padding-block:clamp(28px,3.8vw,60px)}
+.report-links .sib-info .pf-credit {margin:0 0 12px;color:var(--pf-muted);font-size:14px;line-height:1.5}
+.report-links .sib-feature .pf-image,.sib-tile .pf-image {aspect-ratio:16/9}
+.sib-feature .pf-image img,.sib-tile .pf-image img {object-fit:contain}
+.sib-tile:hover .pf-image img {transform:none}
+.sib-feature .pf-card-name {align-items:center;justify-content:flex-start;gap:20px;font-size:clamp(43px,5vw,78px);line-height:1}
+.sib-feature .pf-card-name .pf-arrow {width:.46em;height:.46em;color:var(--pf-gold);margin-top:0}
+.sib-feature:lang(ar) .pf-card-name {font-size:clamp(34px,3.8vw,62px);line-height:1.5;letter-spacing:0}
+.sib-feature:lang(ar) .pf-credit {font-size:17px;letter-spacing:0;margin-bottom:4px}
+.report-links .sib-feature .pf-role {font-size:clamp(17px,1.5vw,23px);margin-top:10px}
+.sib-feature:hover .pf-card-name {color:var(--pf-gold)}
+.sib-result {font-size:15px;line-height:1.45;font-weight:500;color:var(--pf-gold);margin-top:5px}
+.sib-feature .sib-result {display:inline-block;text-wrap:balance;border-top:1px solid var(--pf-line);padding-top:15px;margin-top:24px;font-size:clamp(15px,1.25vw,20px)}
+.sib-result:lang(ar) {line-height:1.7;font-size:17px}
+.sib-feature:lang(ar) .sib-result {font-size:clamp(17px,1.4vw,22px)}
+.pf-container a.sib-text {color:var(--pf-gold);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.2em}
+#monItems .sib-art {object-fit:contain;transform:none;background:#090909}
+.pf-container a.sib-poster {display:block;position:relative;isolation:isolate}
+.sib-view {position:absolute;bottom:4%;inset-inline-end:2.4%;background:#100f0ef5;color:var(--pf-fg);display:flex;align-items:center;justify-content:center;gap:9px;line-height:1.25;padding:12px 18px;border-radius:99px;font-size:15px;font-weight:500}
+.sib-view:lang(ar) {font-size:17px}
+.sib-poster:is(:hover,:focus-visible) .sib-view {color:var(--pf-bg);background:var(--pf-gold)}
+.sib-film .pf-media figcaption {gap:2px 10px}
+.pf-container .sib-film .sib-award {display:flex;flex-direction:column;align-items:flex-start;border-inline-start:2px solid var(--pf-orange);margin-block:22px;padding-inline-start:15px;color:var(--pf-gold);font-size:clamp(17px,1.35vw,21px);font-weight:600;line-height:1.42}
+.sib-award span+span {display:inline-flex;align-items:center;gap:7px;font-size:15px;font-weight:400;color:var(--pf-fg);margin-top:3px}
+.sib-film .sib-award:lang(ar) {font-size:21px}
+.sib-film .sib-award:lang(ar) span+span {font-size:17px}
+.sib-film .pf-sub {color:var(--pf-fg)}
+.sib-film .pf-story p {color:var(--pf-fg)}
+.sib-film .pf-story dl {margin-block:20px;grid-template-columns:fit-content(31%) minmax(0,1fr)}
+@media(max-width:940px){
+ .sib-film .pf-story .sib-award {margin-block:0 18px}
+ .sib-film .pf-story p {max-width:76ch}
+ .sib-feature .sib-result {margin-top:14px;padding-top:10px}
+}
+@media(max-width:710px){
+ .sib-feature {grid-template-columns:1fr;gap:18px}
+ .report-links .sib-info .pf-credit {font-size:12.5px;margin-bottom:6px}
+ .report-links .sib-info:lang(ar) .pf-credit {font-size:16px}
+ .report-links .sib-feature .pf-card-name {font-size:clamp(34px,9.8vw,55px);gap:12px}
+ .report-links .sib-feature:lang(ar) .pf-card-name {font-size:clamp(28px,7vw,45px)}
+ .report-links .sib-feature .pf-role {margin-top:5px}
+ .sib-view,.sib-view:lang(ar) {position:static;background:var(--pf-orange);color:var(--pf-bg);margin-top:12px;min-height:44px}
+}
+
+.sib-award span:first-child {text-wrap:balance}
+@media(max-width:374px){.sib-film .pf-story dl {grid-template-columns:1fr;gap:7px}}
+@media(max-width:920px){#monitor:has(.mon-item.on .sib-art) .pgm {visibility:hidden}}
+@media(max-width:700px) and (min-height:795px){#meta:has(a[href="/work-soaked-in-blood.html"]) p.note {display:block;max-width:40ch;color:var(--pf-gold,#ffc27a);font-size:13px;line-height:1.45;margin-top:12px}}
